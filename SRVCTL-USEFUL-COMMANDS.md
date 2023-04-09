@@ -15,3 +15,22 @@ There are lots of options used with SRVCTL command, these options and their desc
 {{{-a Available list}}}
 {{{-p TAF (Transparent application failover policy)}}}
 {{{-v Verbose}}}
+
+## SRVCTL Status and Config Database
+You can check all instance status of database as follows.
+
+`srvctl status database -d DB_NAME`
+
+
+`[oracle@MSDBdbadm01 ~]$ srvctl status database -d MSDB`
+
+`Instance MSDB1 is running on node MSDBdbadm01`
+
+`Instance MSDB2 is running on node MSDBdbadm02`
+
+`Instance MSDB3 is running on node MSDBdbadm03`
+
+`Instance MSDB4 is running on node MSDBdbadm04`
+
+`[oracle@MSDBdbadm01 ~]$`
+
