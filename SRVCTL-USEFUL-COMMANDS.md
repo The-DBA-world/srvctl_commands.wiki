@@ -1,7 +1,4 @@
 # What is the SRVCTL
-```
-
-```
 
 SRVCTL ( Server Control ) is very important utility on RAC Databases for Oracle DBA. You can start and stop the database and instances and move or remove instances and services very easily.
 
